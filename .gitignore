@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.next/
+out/
+build/
+.env
+.env.local
+*.log
+coverage/
+.turbo/
+apps/api/src/generated/
+.DS_Store
+Thumbs.db
+infra/data/
